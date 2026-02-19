@@ -1,0 +1,3 @@
+domain\OrderTest.class
+domain\ProductTest.class
+service\OrderServiceTest.class
